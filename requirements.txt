@@ -1,0 +1,6 @@
+wikipedia-api
+networkx
+pyarrow
+pyvis
+matplotlib
+scipy
